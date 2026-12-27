@@ -47,6 +47,7 @@ export const demos: Record<string, ComponentType> = {
   "command-palette": dynamic(
     () => import("./command-palette/CommandPalette.demo"),
   ),
+  "deals-reflow": dynamic(() => import("./deals-reflow/DealsReflow.demo")),
 };
 
 export function getDemo(slug: string): ComponentType | undefined {

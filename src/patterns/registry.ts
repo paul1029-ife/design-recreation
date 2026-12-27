@@ -3,6 +3,7 @@ import type { PatternCategory, PatternDomain, PatternMeta } from "./types";
 import { meta as contextualToolbar } from "./contextual-toolbar/meta";
 import { meta as copyFeedback } from "./copy-feedback/meta";
 import { meta as createMenu } from "./create-menu/meta";
+import { meta as dealsReflow } from "./deals-reflow/meta";
 import { meta as deleteWithUndo } from "./delete-with-undo/meta";
 import { meta as editableLabel } from "./editable-label/meta";
 import { meta as expandingSegments } from "./expanding-segments/meta";
@@ -52,6 +53,7 @@ const ALL: readonly PatternMeta[] = [
   voiceTranscript,
   megaNav,
   commandPalette,
+  dealsReflow,
 ];
 
 /** Public patterns, newest first. Drafts are excluded. */

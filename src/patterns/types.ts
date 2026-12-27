@@ -91,6 +91,11 @@ export interface PatternMeta {
   /** Surfaced on the homepage. Keep to ~6 across the whole library. */
   readonly featured: boolean;
   readonly dependencies: readonly PatternDependency[];
+  /**
+   * Preview canvas size. `wide` breaks out of the page column and grows with
+   * the demo, for patterns whose widest layout does not fit the default.
+   */
+  readonly stage?: "wide";
   /** Original design, where this is a recreation or adaptation. */
   readonly credit?: { readonly author: string; readonly url: string };
   /** ISO date. Powers "Recently added". */

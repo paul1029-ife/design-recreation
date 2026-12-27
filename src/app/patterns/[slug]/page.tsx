@@ -96,7 +96,17 @@ export default async function PatternPage({ params }: PageProps) {
           being created during render. createElement says what is actually
           happening, which is that an element is being created.
         */}
-        {Demo ? <PreviewSurface>{createElement(Demo)}</PreviewSurface> : null}
+        {Demo ? (
+          <PreviewSurface
+            className={
+              meta.stage === "wide"
+                ? "mx-[calc(50%-min(50vw-1rem,29rem))] h-auto px-2 sm:px-6"
+                : undefined
+            }
+          >
+            {createElement(Demo)}
+          </PreviewSurface>
+        ) : null}
 
         {/*
           Deliberately not a heading. The README owns the Installation section
